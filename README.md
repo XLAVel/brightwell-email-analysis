@@ -6,7 +6,7 @@ An email marketing analysis for a direct-to-consumer coffee company, in SQL, Exc
 
 > Brightwell Coffee Roasters is a practice case with a sample dataset. It shows the method, not a real company's results.
 
-**[Read the case study](https://xavierveloso.com/projects/brightwell-email/)** · **[Download the dashboard (.pbix)](Brightwell_Email_Dashboard.pbix)**
+**[Read the case study](https://xavierveloso.com/projects/brightwell-email/)**
 
 ## The question
 
@@ -47,15 +47,12 @@ Email is the company's most profitable channel, but unsubscribes are rising and 
 
 | Path | Contents |
 | --- | --- |
-| `Brightwell_Email_Dashboard.pbix` | The dashboard, with data. Open in Power BI Desktop |
+| `screenshots/` | The three dashboard pages |
 | `powerbi/Campaigns.tmdl` | The data model as readable text: Power Query cleaning steps and all 23 DAX measures |
-| `powerbi/Brightwell_PowerBI_Project.zip` | The full report as a Power BI project (TMDL and PBIR) |
 | `sql/` | Cleaning views and every query (SQLite) |
 | `excel/` | Workbook with live formulas, including the weekly cap model |
 | `report/` | One-page summary for the Head of Marketing |
 | `data/` | Raw campaign data, as received |
-
-To open the project version, unzip it, open `Brightwell Email Dashboard.pbip` in Power BI Desktop and select **Refresh now**.
 
 ## Author
 
