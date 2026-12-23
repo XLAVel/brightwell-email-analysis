@@ -1,0 +1,247 @@
+campaign_id,send_datetime,campaign_type,subject_line_style,audience_segment,emails_sent,emails_delivered,unique_opens,unique_clicks,conversions,revenue,unsubscribes
+EM-0001,2024-01-02 17:00,Newsletter,Question,All Subscribers,47474,47085,15900,1203,32,1675.54,56
+EM-0002,2024-01-05 12:00,Seasonal,Urgency,New Subscribers,5214,5146,2155,230,7,290.88,13
+EM-0003,2024-01-09 10:00,Newsletter,Personalized,All Subscribers,48091,47667,21196,1945,23,1087.89,60
+EM-0004,2024-01-16 19:00,Newsletter,Personalized,All Subscribers,47874,46598,19191,1940,28,1401.49,42
+EM-0005,2024-01-22 20:00,Re-engagement,Discount Offer,Lapsed 90+ Days,18512,18062,1870,285,23,960.93,120
+EM-0006,2024-01-23 20:00,Newsletter,Plain/Descriptive,All Subscribers,48232,47244,13986,1359,36,1979.03,68
+EM-0007,2024-01-25 11:00,Seasonal,Plain/Descriptive,All Subscribers,48976,47777,13500,1711,42,2011.78,159
+EM-0008,2024-01-30 08:00,Newsletter,Plain/Descriptive,All Subscribers,48636,48241,15616,1394,13,620.27,64
+EM-0009,2024-02-03 09:00,Product Launch,Discount Offer,All Subscribers,49023,48279,17214,2936,283,12237.31,49
+EM-0010,2024-02-06 09:00,Newsletter,Personalized,All Subscribers,49461,48733,20101,2208,39,1792.64,105
+EM-0011,2024-02-10 06:00,Promotional,Personalized,Active Buyers,15976,15719,6129,700,21,901.22,53
+EM-0012,2024-02-10 08:00,Seasonal,Question,Active Buyers,15520,15133,5494,545,16,705.49,68
+EM-0013,2024-02-13 09:00,Newsletter,Question,All Subscribers,49139,48824,17594,1476,30,1560.36,119
+EM-0014,2024-02-16 14:00,Promotional,Discount Offer,All Subscribers,49884,48899,15080,1963,182,8237.39,162
+EM-0015,2024-02-16 17:00,Product Launch,Question,Active Buyers,16053,15860,5739,822,32,1537.89,30
+EM-0016,2024-02-20 11:00,Newsletter,Plain/Descriptive,All Subscribers,49890,48964,15772,1316,6,272.96,73
+EM-0017,2024-02-27 08:00,Newsletter,Question,All Subscribers,50377,49987,18029,1863,38,1637.20,66
+EM-0018,2024-03-05 20:00,Newsletter,Question,All Subscribers,50701,49653,17358,1419,22,965.49,57
+EM-0019,2024-03-10 14:00,Promotional,Urgency,All Subscribers,50182,49819,12341,1540,42,2143.96,180
+EM-0020,2024-03-11 11:00,Product Launch,Personalized,All Subscribers,50886,49683,18163,2706,140,5884.80,99
+EM-0021,2024-03-12 11:00,Newsletter,Plain/Descriptive,All Subscribers,50670,49398,13980,1204,7,287.37,106
+EM-0022,2024-03-15 19:00,Re-engagement,Personalized,Lapsed 90+ Days,19519,19217,2641,256,7,341.07,119
+EM-0023,2024-03-19 08:00,Newsletter,Question,all subscribers,50751,50202,18764,1361,32,1323.08,63
+EM-0024,2024-03-24 06:00,Re-engagement,Urgency,Lapsed 90+ Days,19465,19111,20639,98,4,205.11,131
+EM-0025,2024-03-26 08:00,Newsletter,Plain/Descriptive,All Subscribers,51368,49954,15728,1275,35,1704.65,67
+EM-0026,2024-03-28 17:00,Promotional,Personalized,Active Buyers,16650,16464,7544,981,19,936.90,40
+EM-0027,2024-04-01 10:00,Re-engagement,Plain/Descriptive,Lapsed 90+ Days,19428,19242,2726,273,6,263.81,123
+EM-0028,2024-04-02 10:00,Product Launch,Personalized,All Subscribers,52143,51358,20358,2885,195,8561.44,131
+EM-0029,2024-04-02 17:00,Newsletter,Question,All Subscribers,51665,50949,16892,1357,22,1125.42,119
+EM-0030,2024-04-08 11:00,Promotional,Plain/Descriptive,Active Buyers,16772,16347,5972,724,30,1283.90,53
+EM-0031,2024-04-09 17:00,Newsletter,Question,All Subscribers,51724,50425,17699,1342,17,828.36,126
+EM-0032,2024-04-13 08:00,Seasonal,Question,All Subscribers,52655,51715,16324,2074,81,4019.63,180
+EM-0033,2024-04-16 09:00,Seasonal,Discount Offer,All Subscribers,53244,52706,17084,2602,242,9800.95,263
+EM-0034,2024-04-16 12:00,Newsletter,Plain/Descriptive,All Subscribers,52064,50651,16699,1264,19,974.49,184
+EM-0035,2024-04-16 12:00,Product Launch,Discount Offer,New Subscribers,5726,5628,2299,413,36,1530.63,22
+EM-0036,2024-04-20 09:00,Re-engagement,Plain/Descriptive,Lapsed 90+ Days,19857,19413,1638,188,7,345.58,157
+EM-0037,2024-04-23 08:00,Newsletter,Personalized,All Subscribers,52479,51843,20017,1855,38,1550.87,72
+EM-0038,2024-04-28 09:00,Promotional,Discount Offer,Active Buyers,17174,16851,6572,924,78,2786.86,46
+EM-0039,2024-04-30 12:00,Newsletter,Question,All Subscribers,53673,52907,16967,1725,30,1231.27,60
+EM-0040,2024-05-07 09:00,Newsletter,Personalized,All Subscribers,53988,53475,20289,1699,30,1323.89,135
+EM-0040,2024-05-07 09:00,Newsletter,Personalized,All Subscribers,53988,53475,20289,1699,30,1323.89,135
+EM-0041,2024-05-10 19:00,Promotional,Personalized,New Subscribers,5965,5918,2841,376,6,253.79,20
+EM-0042,2024-05-12 14:00,Promotional,Question,Active Buyers,17069,16636,6120,769,31,1499.68,54
+EM-0043,2024-05-13 17:00,Promotional,Plain/Descriptive,Active Buyers,17116,16848,5582,651,19,908.97,90
+EM-0044,2024-05-14 10:00,Newsletter,Plain/Descriptive,All Subscribers,53482,53030,14855,1442,26,1190.72,242
+EM-0045,2024-05-15 20:00,Product Launch,Discount Offer,Active Buyers,17499,17286,5720,1051,110,3670.94,75
+EM-0046,2024-05-18 12:00,Promotional,Plain/Descriptive,All Subscribers,54336,53556,12109,1455,56,2479.28,293
+EM-0047,2024-05-19 08:00,Promotional,Discount Offer,Active Buyers,17444,17224,5517,739,56,2042.49,116
+EM-0048,2024-05-21 11:00,Newsletter,Plain/Descriptive,All Subscribers,54511,54143,18693,1996,32,1535.99,61
+EM-0049,2024-05-28 19:00,Newsletter,Question,All Subscribers,54639,53678,17312,1435,27,1111.59,120
+EM-0050,2024-05-29 14:00,Promotional,Question,All Subscribers,55342,53933,16958,2222,64,2820.29,161
+EM-0051,2024-06-01 09:00,Seasonal,Discount Offer,All Subscribers,54525,53614,15426,2146,187,8785.09,199
+EM-0052,2024-06-04 09:00,Promotional,Discount Offer,New Subscribers,6032,5935,2685,386,35,1458.00,15
+EM-0053,2024-06-04 12:00,Newsletter,Plain/Descriptive,All Subscribers,54937,53684,17953,1662,39,1607.91,66
+EM-0054,2024-06-11 17:00,Newsletter,Personalized,All Subscribers,54931,54038,20199,1533,30,1232.23,65
+EM-0055,2024-06-18 19:00,Newsletter,Plain/Descriptive,All Subscribers,55744,54587,17594,1705,28,1101.21,68
+EM-0056,2024-06-25 14:00,Newsletter,Question,All Subscribers,55497,54349,19118,1141,17,696.25,125
+EM-0057,2024-06-26 14:00,Promotional,Discount Offer,Active Buyers,18062,17843,7006,1172,99,3381.34,56
+EM-0058,2024-06-26 19:00,Seasonal,Personalized,VIP,3317,3270,1820,227,14,952.16,7
+EM-0059,2024-07-02 09:00,Newsletter,Question,All Subscribers,55628,54080,20897,1945,41,1808.96,60
+EM-0060,2024-07-09 19:00,Newsletter,Plain/Descriptive,All Subscribers,56124,54554,18785,1907,9,394.69,64
+EM-0061,2024-07-16 20:00,Newsletter,Question,All Subscribers,56881,55540,17571,1360,6,,127
+EM-0062,2024-07-17 08:00,Promotional,Discount Offer,All Subscribers,56711,55387,16357,2228,192,6982.05,189
+EM-0063,2024-07-18 12:00,Re-engagement,Question,Lapsed 90+ Days,21565,21293,3966,443,15,746.71,132
+EM-0064,2024-07-23 11:00,Newsletter,Plain/Descriptive,All Subscribers,56682,55422,17718,1265,23,1167.32,65
+EM-0065,2024-07-24 19:00,Promotional,Question,Active Buyers,18413,17960,7965,995,31,1495.78,48
+EM-0066,2024-07-30 08:00,Newsletter,Personalized,All Subscribers,56936,56138,19190,1686,37,1646.62,69
+EM-0067,2024-08-06 11:00,Newsletter,Question,All Subscribers,58701,57411,21179,2014,61,2671.23,69
+EM-0068,2024-08-10 17:00,Promotional,Plain/Descriptive,VIP,3473,3412,1574,176,11,775.74,4
+EM-0069,2024-08-12 10:00,Promotional,Discount Offer,All Subscribers,57680,56211,16480,2757,264,9359.59,262
+EM-0070,2024-08-12 17:00,Promotional,Discount Offer,Active Buyers,18513,18361,6406,1055,82,3641.38,85
+EM-0071,2024-08-13 08:00,Newsletter,Plain/Descriptive,All Subscribers,58641,57328,17551,1524,14,662.96,199
+EM-0072,2024-08-15 09:00,Promotional,Urgency,All Subscribers,59136,58339,16510,2043,64,2872.14,315
+EM-0073,2024-08-20 09:00,Newsletter,Plain/Descriptive,All Subscribers,58810,57400,21371,1776,21,1078.28,86
+EM-0074,2024-08-26 09:00,Promotional,Personalized,Active Buyers,18820,18301,8649,1041,39,1803.64,71
+EM-0075,2024-08-27 12:00,Newsletter,Plain/Descriptive,All Subscribers,59223,58398,17487,1570,29,1371.49,148
+EM-0076,2024-08-30 14:00,Promotional,Plain/Descriptive,Active Buyers,18699,18424,6485,859,47,1828.00,70
+EM-0077,2024-09-03 11:00,Newsletter,Plain/Descriptive,All Subscribers,58586,58178,18655,1715,40,1670.09,61
+EM-0078,2024-09-05 19:00,Promotional,Urgency,All Subscribers,59380,58244,18013,2571,84,3938.66,214
+EM-0079,2024-09-10 17:00,Newsletter,Personalized,All Subscribers,59708,59197,22301,1732,8,385.77,62
+EM-0080,2024-09-16 09:00,Re-engagement,Urgency,Lapsed 90+ Days,22525,22221,1239,117,4,184.00,220
+EM-0081,2024-09-17 09:00,Newsletter,Plain/Descriptive,All Subscribers,60943,60023,17516,1314,6,245.40,268
+EM-0082,2024-09-18 06:00,Product Launch,Urgency,All Subscribers,60307,59687,64461,1664,91,3870.99,295
+EM-0083,2024-09-20 09:00,Product Launch,Discount Offer,All Subscribers,59648,59269,17878,2895,326,10046.94,248
+EM-0084,2024-09-20 09:00,Promotional,Question,Active Buyers,19290,18851,7313,947,29,1190.64,94
+EM-0085,2024-09-24 14:00,Newsletter,Personalized,All Subscribers,60455,59206,63942,2083,21,1054.62,62
+EM-0086,2024-10-01 09:00,Newsletter,Plain/Descriptive,All Subscribers,60961,59581,21246,1862,9,370.37,81
+EM-0087,2024-10-07 08:00,Product Launch,Plain/Descriptive,Active Buyers,19264,18957,7808,1195,62,2772.12,19
+EM-0088,2024-10-08 19:00,Newsletter,Question,All Subscribers,61637,60648,21694,1876,36,1819.10,79
+EM-0089,2024-10-15 12:00,Newsletter,Question,All Subscribers,61413,60720,19393,1819,28,1333.95,84
+EM-0090,2024-10-22 10:00,Newsletter,Plain/Descriptive,All Subscribers,61741,61209,20045,1945,14,645.26,67
+EM-0091,2024-10-26 11:00,Product Launch,Discount Offer,All Subscribers,61524,60117,18348,3289,356,14617.94,77
+EM-0092,2024-10-29 09:00,Newsletter,Question,All Subscribers,61268,60409,20097,1577,19,810.15,140
+EM-0093,2024-10-31 11:00,Product Launch,Plain/Descriptive,All Subscribers,61359,60641,18762,2597,149,6195.54,126
+EM-0094,2024-11-01 10:00,Re-engagement,Discount Offer,Lapsed 90+ Days,23904,23505,3235,455,37,1442.69,142
+EM-0095,2024-11-04 11:00,Promotional,Plain/Descriptive,All Subscribers,61949,61178,17451,2021,65,3193.00,208
+EM-0096,2024-11-05 08:00,Newsletter,Plain/Descriptive,All Subscribers,63295,61646,19070,1904,9,386.19,144
+EM-0097,2024-11-10 10:00,Re-engagement,Question,Lapsed 90+ Days,23973,23319,3219,336,13,482.83,117
+EM-0098,2024-11-12 09:00,Newsletter,Personalized,All Subscribers,62336,60790,25388,1872,17,773.31,70
+EM-0099,2024-11-12 20:00,Seasonal,Personalized,Active Buyers,20218,20040,8688,1066,30,1290.93,51
+EM-0100,2024-11-18 17:00,Seasonal,Personalized,New Subscribers,6978,6908,3187,405,15,735.59,14
+EM-0101,2024-11-19 10:00,Newsletter,Plain/Descriptive,All Subscribers,62893,61433,20984,1636,22,1055.94,64
+EM-0102,2024-11-25 09:00,Promotional,Question,New Subscribers,6936,6856,2939,350,26,1163.72,30
+EM-0103,2024-11-26 11:00,Newsletter,Plain/Descriptive,All Subscribers,62778,61129,17176,1208,37,1630.97,212
+EM-0104,2024-11-29 06:00,Promotional,Discount Offer,All Subscribers,63548,62921,16177,2319,235,9109.32,277
+EM-0105,2024-12-01 09:00,Promotional,Urgency,Active Buyers,20613,20298,7036,966,71,2650.57,108
+EM-0106,2024-12-03 14:00,Newsletter,Plain/Descriptive,All Subscribers,63758,62940,17263,1466,66,3245.77,147
+EM-0107,2024-12-03 17:00,Promotional,Urgency,VIP,3835,3728,1742,243,24,1465.06,17
+EM-0108,2024-12-08 12:00,Promotional,Question,New Subscribers,6967,6887,3004,417,23,1061.31,30
+EM-0109,2024-12-10 09:00,Newsletter,Plain/Descriptive,All Subscribers,63560,62687,18149,1726,18,924.17,290
+EM-0110,2024-12-12 17:00,Seasonal,Urgency,Active Buyers,20706,20514,6662,813,28,1261.56,146
+EM-0111,2024-12-13 11:00,Promotional,Discount Offer,Active Buyers,20630,20245,6644,890,80,2973.11,113
+EM-0112,2024-12-14 08:00,Product Launch,Discount Offer,Active Buyers,20573,20354,6358,1092,113,3588.49,87
+EM-0113,2024-12-14 17:00,Re-engagement,Plain/Descriptive,Lapsed 90+ Days,24732,24179,1208,143,2,101.37,193
+EM-0114,2024-12-17 06:00,Newsletter,Plain/Descriptive,All Subscribers,64799,63021,17719,1480,26,1129.16,89
+EM-0115,2024-12-20 10:00,Seasonal,Discount Offer,All Subscribers,64178,62888,20482,3228,216,9843.01,150
+EM-0116,2024-12-24 14:00,Newsletter,Question,All Subscribers,65005,63911,20109,1761,44,2163.05,135
+EM-0117,2024-12-26 11:00,Product Launch,Personalized,Active Buyers,21043,20663,9633,1266,69,3191.39,44
+EM-0118,2024-12-28 10:00,Promotional,Discount Offer,Active Buyers,20762,20507,8124,1185,83,3029.30,83
+EM-0119,2024-12-31 09:00,Newsletter,Personalized,All Subscribers,64490,62819,25871,2200,59,2670.83,76
+EM-0120,2025-01-07 12:00,Re-engagement,Urgency,Lapsed 90+ Days,24816,24619,2507,228,8,407.02,167
+EM-0121,2025-01-07 17:00,Newsletter,Plain/Descriptive,All Subscribers,66167,64708,18350,1426,8,354.76,153
+EM-0122,2025-01-08 09:00,Product Launch,Plain/Descriptive,Active Buyers,20737,20560,8128,1284,82,3493.70,49
+EM-0122,2025-01-08 09:00,Product Launch,Plain/Descriptive,Active Buyers,20737,20560,8128,1284,82,3493.70,49
+EM-0123,2025-01-14 06:00,Newsletter,Question,All Subscribers,65451,63824,20459,1417,16,794.66,82
+EM-0124,2025-01-18 14:00,Seasonal,Personalized,Active Buyers,20914,20441,8358,1049,44,2427.12,56
+EM-0125,2025-01-21 10:00,Newsletter,Plain/Descriptive,All Subscribers,66156,64885,23064,1573,17,757.89,84
+EM-0126,2025-01-22 10:00,Promotional,Discount Offer,VIP,3919,3869,2034,287,33,1831.84,11
+EM-0127,2025-01-28 11:00,Newsletter,Question,all subscribers,66693,65747,22256,1900,9,373.76,72
+EM-0128,2025-01-30 09:00,Seasonal,Personalized,All Subscribers,66072,64908,23086,2655,108,4291.74,147
+EM-0129,2025-02-04 12:00,Newsletter,Question,All Subscribers,66077,65508,70748,2145,48,2200.61,160
+EM-0130,2025-02-05 11:00,Promotional,Discount Offer,Active Buyers,21318,20742,8033,1432,101,4387.97,65
+EM-0130,2025-02-05 11:00,Promotional,Discount Offer,Active Buyers,21318,20742,8033,1432,101,4387.97,65
+EM-0131,2025-02-08 10:00,Promotional,Personalized,VIP,3990,3965,2012,264,16,842.71,6
+EM-0132,2025-02-11 06:00,Newsletter,Personalized,All Subscribers,66993,66590,21757,2103,22,994.90,68
+EM-0133,2025-02-15 09:00,Seasonal,Discount Offer,Active Buyers,21829,21369,8812,1249,110,4019.48,51
+EM-0134,2025-02-17 10:00,Promotional,Question,All Subscribers,66895,65513,19207,2563,72,3724.24,390
+EM-0135,2025-02-17 20:00,Promotional,Plain/Descriptive,VIP,4075,3972,1555,191,12,820.16,16
+EM-0136,2025-02-18 17:00,Newsletter,Question,All Subscribers,68315,66582,21097,1720,8,412.93,289
+EM-0137,2025-02-21 19:00,Seasonal,Discount Offer,Active Buyers,21660,21451,7422,972,84,3151.33,126
+EM-0138,2025-02-22 09:00,Promotional,Discount Offer,Active Buyers,21523,21201,7327,1229,106,3846.09,133
+EM-0139,2025-02-25 12:00,Newsletter,Personalized,All Subscribers,68054,66892,23287,2355,57,2554.22,158
+EM-0140,2025-02-26 17:00,Promotional,Discount Offer,All Subscribers,67970,66813,19340,2878,273,9560.30,246
+EM-0141,2025-03-02 06:00,Promotional,Plain/Descriptive,All Subscribers,67661,66694,15349,2033,60,2875.38,225
+EM-0142,2025-03-04 10:00,Newsletter,Question,All Subscribers,69294,67568,26096,2104,17,730.48,90
+EM-0143,2025-03-11 10:00,Newsletter,Question,All Subscribers,67700,66549,24185,2279,70,2892.85,81
+EM-0144,2025-03-12 06:00,Promotional,Personalized,All Subscribers,69542,68851,21339,2305,89,4678.46,194
+EM-0145,2025-03-18 10:00,Newsletter,Question,All Subscribers,69118,68381,24713,1867,9,413.80,71
+EM-0146,2025-03-18 17:00,Product Launch,Discount Offer,New Subscribers,7508,7349,3404,610,64,2476.38,9
+EM-0147,2025-03-25 12:00,Newsletter,Plain/Descriptive,All Subscribers,68652,68064,23225,1979,67,2999.68,138
+EM-0148,2025-03-25 19:00,Seasonal,Question,Active Buyers,22136,21698,8647,1027,32,1502.00,90
+EM-0149,2025-03-30 10:00,Promotional,Plain/Descriptive, VIP,4188,4080,1881,211,14,916.53,12
+EM-0150,2025-04-01 06:00,Newsletter,Personalized,All Subscribers,69520,68082,25937,2291,68,2917.00,79
+EM-0151,2025-04-08 12:00,Newsletter,Plain/Descriptive,All Subscribers,69954,69309,23266,2071,37,1529.88,81
+EM-0152,2025-04-15 20:00,Newsletter,Plain/Descriptive,All Subscribers,69544,67859,18080,1720,8,366.88,83
+EM-0153,2025-04-22 11:00,Newsletter,Question,All Subscribers,71366,70673,21834,1777,19,904.43,274
+EM-0154,2025-04-22 11:00,Promotional,Personalized,Active Buyers,22860,22312,8873,1247,46,2087.46,116
+EM-0155,2025-04-23 08:00,Product Launch,Discount Offer,VIP,4228,4171,1918,329,42,2087.35,9
+EM-0156,2025-04-24 17:00,Product Launch,Plain/Descriptive,All Subscribers,70885,69037,18883,2321,133,5643.22,217
+EM-0157,2025-04-29 11:00,Newsletter,Personalized,All Subscribers,70836,70230,27068,2269,16,714.84,86
+EM-0158,2025-04-30 11:00,Product Launch,Discount Offer,All Subscribers,70177,68697,22288,3832,389,16420.19,82
+EM-0159,2025-05-06 12:00,Newsletter,Plain/Descriptive,All Subscribers,70985,69787,20811,1999,11,467.28,179
+EM-0160,2025-05-08 09:00,Product Launch,Urgency,Active Buyers,22670,22067,9114,1353,80,4094.31,62
+EM-0161,2025-05-10 08:00,Re-engagement,Question,lapsed 90+ days,27256,26626,2570,265,9,418.80,178
+EM-0162,2025-05-13 12:00,Newsletter,Personalized,All Subscribers,70862,68929,26084,2010,37,1597.05,234
+EM-0163,2025-05-15 11:00,Promotional,Question,Active Buyers,23306,22768,9077,1178,48,2613.62,111
+EM-0164,2025-05-16 10:00,Promotional,Personalized,All Subscribers,72905,71772,26289,3593,95,4699.11,319
+EM-0165,2025-05-17 08:00,Promotional,Discount Offer,All Subscribers,71901,70515,19043,2838,218,7633.12,331
+EM-0166,2025-05-19 10:00,Promotional,Personalized,All Subscribers,72162,71676,26915,3533,121,4118.41,265
+EM-0167,2025-05-20 09:00,Newsletter,Personalized, All Subscribers,71913,71182,27603,2992,54,2152.88,180
+EM-0168,2025-05-21 06:00,Promotional,Personalized,Active Buyers,22953,22745,9589,1242,49,2129.01,68
+EM-0169,2025-05-27 08:00,Newsletter,Question,All Subscribers,72035,71257,27220,2403,23,1175.59,70
+EM-0169,2025-05-27 08:00,Newsletter,Question,All Subscribers,72035,71257,27220,2403,23,1175.59,70
+EM-0170,2025-06-03 10:00,Newsletter,Plain/Descriptive,All Subscribers,72164,71670,25008,2204,44,2079.44,160
+EM-0171,2025-06-06 10:00,Promotional,Plain/Descriptive,Active Buyers,23106,22810,24634,997,39,1792.53,80
+EM-0172,2025-06-08 10:00,Seasonal,Discount Offer,New Subscribers,8083,8009,3558,553,50,1753.11,39
+EM-0173,2025-06-10 11:00,Re-engagement,Question,Lapsed 90+ Days,27583,27366,3710,354,20,984.42,183
+EM-0174,2025-06-10 17:00,Newsletter,Plain/Descriptive,All Subscribers,72943,71976,21943,1789,8,398.04,175
+EM-0175,2025-06-11 19:00,Promotional,Personalized,All Subscribers,73259,71412,24970,3001,82,4170.15,249
+EM-0176,2025-06-17 19:00,Newsletter,Personalized,All Subscribers,72604,71851,25652,2309,81,3829.22,174
+EM-0177,2025-06-18 08:00,Promotional,Discount Offer,Active Buyers,23340,23144,8588,1070,104,3881.46,71
+EM-0178,2025-06-22 20:00,Promotional,Personalized,VIP,4442,4361,1941,266,17,1157.01,10
+EM-0179,2025-06-24 14:00,Newsletter,Personalized,All Subscribers,74306,73257,26085,2607,13,604.13,93
+EM-0180,2025-06-26 09:00,Promotional,Plain/Descriptive,Active Buyers,23798,23193,9986,1341,42,2063.73,71
+EM-0181,2025-07-01 08:00,Newsletter,Plain/Descriptive,All Subscribers,73400,72744,22941,2129,22,1009.85,76
+EM-0182,2025-07-08 11:00,Newsletter,Plain/Descriptive,All Subscribers,74295,73099,23470,1825,23,1228.96,86
+EM-0183,2025-07-15 10:00,Newsletter,Question,All Subscribers,75747,73954,30082,2960,60,2644.81,105
+EM-0184,2025-07-22 08:00,Newsletter,Personalized,All Subscribers,74367,72590,29445,2209,11,508.72,76
+EM-0185,2025-07-29 12:00,Newsletter,Personalized,All Subscribers,75393,74894,27440,2394,25,1115.24,96
+EM-0186,2025-08-05 11:00,Newsletter,Personalized,All Subscribers,74858,74075,27722,1816,10,444.10,90
+EM-0187,2025-08-07 10:00,Promotional,Plain/Descriptive,Active Buyers,24271,23799,10187,1344,46,1534.55,55
+EM-0188,2025-08-12 10:00,Newsletter,Plain/Descriptive,All Subscribers,76071,74297,27430,2535,21,930.24,97
+EM-0189,2025-08-16 19:00,Re-engagement,Discount Offer,Lapsed 90+ Days,28650,28185,2762,379,34,1163.48,165
+EM-0190,2025-08-19 10:00,Newsletter,Plain/Descriptive,All Subscribers,75900,74917,25181,2360,36,1549.88,86
+EM-0191,2025-08-20 09:00,Seasonal,Question,VIP,4569,4446,2175,283,18,1226.56,8
+EM-0192,2025-08-26 08:00,Newsletter,Question,All Subscribers,76528,75929,27429,2538,34,1539.66,159
+EM-0193,2025-08-28 19:00,Promotional,Personalized,All Subscribers,78179,77408,28193,3555,138,6898.24,263
+EM-0194,2025-08-31 17:00,Promotional,Question,Active Buyers,24802,24650,8853,979,34,1404.12,88
+EM-0195,2025-09-02 10:00,Newsletter,Personalized,all subscribers,77935,76053,29215,2772,38,1715.32,90
+EM-0196,2025-09-06 08:00,Product Launch,Personalized,All Subscribers,78364,77814,26244,3891,229,9384.01,84
+EM-0197,2025-09-08 17:00,Product Launch,Discount Offer,All Subscribers,76538,74898,19694,3329,390,,234
+EM-0198,2025-09-09 08:00,Newsletter,Question,All Subscribers,78092,76336,24756,2702,13,605.18,251
+EM-0199,2025-09-13 19:00,Product Launch,Question,Active Buyers  ,24739,24081,8410,1224,51,2563.26,92
+EM-0199,2025-09-13 19:00,Product Launch,Question,Active Buyers  ,24739,24081,8410,1224,51,2563.26,92
+EM-0200,2025-09-14 06:00,Promotional,Plain/Descriptive,All Subscribers,78058,77514,19432,2608,125,,336
+EM-0201,2025-09-16 11:00,Re-engagement,Urgency,Lapsed 90+ Days,29605,28907,2850,296,13,578.81,177
+EM-0202,2025-09-16 19:00,Newsletter,Plain/Descriptive,All Subscribers,78479,76971,25752,2022,33,1908.56,109
+EM-0203,2025-09-23 10:00,Newsletter,Question,All Subscribers,79330,77279,28845,2450,23,867.39,202
+EM-0204,2025-09-26 17:00,Re-engagement,Question,Lapsed 90+ Days,29687,29266,3518,375,10,454.38,198
+EM-0204,2025-09-26 17:00,Re-engagement,Question,Lapsed 90+ Days,29687,29266,3518,375,10,454.38,198
+EM-0205,2025-09-26 20:00,Promotional,Personalized,Active Buyers,25112,24854,10518,1356,48,2111.03,93
+EM-0205,2025-09-26 20:00,Promotional,Personalized,Active Buyers,25112,24854,10518,1356,48,2111.03,93
+EM-0206,2025-09-30 10:00,Newsletter,Plain/Descriptive,All Subscribers,79046,76881,28555,1514,28,1293.10,93
+EM-0207,2025-10-02 20:00,Promotional,Question,Active Buyers,25072,24684,9312,1146,43,2275.80,65
+EM-0208,2025-10-07 17:00,Newsletter,Plain/Descriptive,All Subscribers,79031,77577,25059,1999,26,1350.99,95
+EM-0209,2025-10-11 06:00,Re-engagement,Urgency,Lapsed 90+ Days,29948,29182,1700,194,7,346.92,178
+EM-0210,2025-10-14 09:00,Newsletter,Personalized,All Subscribers,78500,76969,31975,2895,66,2975.61,101
+EM-0211,2025-10-21 20:00,Newsletter,Plain/Descriptive,All Subscribers,79700,78065,25478,1983,33,1608.80,97
+EM-0212,2025-10-28 17:00,Newsletter,Plain/Descriptive,All Subscribers,81091,79217,23282,1785,16,598.78,92
+EM-0213,2025-11-02 11:00,Promotional,Discount Offer,Active Buyers,25437,25104,9045,1423,124,4705.12,68
+EM-0214,2025-11-04 10:00,Newsletter,Personalized,All Subscribers,81122,80539,30353,2029,20,1115.75,100
+EM-0215,2025-11-10 12:00,Product Launch,Question,Active Buyers,25847,25667,9997,1285,64,2649.34,57
+EM-0216,2025-11-11 20:00,Newsletter,Personalized,All Subscribers,80614,79073,26938,2400,35,1471.38,210
+EM-0216,2025-11-11 20:00,Newsletter,Personalized,All Subscribers,80614,79073,26938,2400,35,1471.38,210
+EM-0217,2025-11-14 06:00,Promotional,Discount Offer,All Subscribers,81335,80796,21942,3486,324,11472.99,284
+EM-0218,2025-11-18 14:00,Newsletter,Personalized,All Subscribers,81729,80139,29897,2136,10,441.81,87
+EM-0219,2025-11-25 19:00,Newsletter,Plain/Descriptive,All Subscribers,80559,79613,23725,2126,85,3525.13,196
+EM-0220,2025-11-29 09:00,Seasonal,Discount Offer,All Subscribers,80446,79125,22439,3286,430,15569.21,308
+EM-0221,2025-11-29 14:00,Seasonal,Personalized,Active Buyers,25840,25136,10657,1321,80,3776.37,95
+EM-0222,2025-12-01 19:00,Promotional,Plain/Descriptive,New Subscribers,9078,9018,3563,397,24,1017.68,51
+EM-0223,2025-12-02 11:00,Newsletter,Personalized,All Subscribers,81981,80911,27226,2160,90,3793.66,378
+EM-0224,2025-12-03 10:00,Promotional,Personalized,All Subscribers,82901,81499,88018,3432,201,10136.43,439
+EM-0225,2025-12-04 08:00,Promotional,Question,New Subscribers,8886,8651,3405,496,25,1200.71,40
+EM-0226,2025-12-04 12:00,Seasonal,Question,All Subscribers,82482,80957,25542,2928,212,9818.45,507
+EM-0227,2025-12-08 09:00,Seasonal,Discount Offer,Active Buyers,26362,25908,8684,1550,183,6358.78,187
+EM-0228,2025-12-09 09:00,Newsletter,Question,All Subscribers,82884,80800,26076,2168,92,3629.09,427
+EM-0229,2025-12-12 08:00,Promotional,Question,Active Buyers,26449,25754,8653,1106,82,4245.62,173
+EM-0230,2025-12-12 09:00,Product Launch,Personalized,New Subscribers,9120,8879,3786,510,48,2226.73,37
+EM-0231,2025-12-12 09:00,Product Launch,Urgency,All Subscribers,82615,80415,16775,2646,207,8809.02,530
+EM-0232,2025-12-14 08:00,Promotional,Plain/Descriptive,New Subscribers,9061,8831,3180,380,26,1229.93,57
+EM-0233,2025-12-16 09:00,Newsletter,Question,All Subscribers,82947,80754,28008,2183,36,1531.71,89
+EM-0234,2025-12-21 14:00,Promotional,Plain/Descriptive,All Subscribers,81554,79463,25698,2981,88,4056.88,197
+EM-0235,2025-12-23 08:00,Newsletter,Plain/Descriptive,All Subscribers,82928,80691,25175,2129,10,483.53,93
+EM-0236,2025-12-25 10:00,Product Launch,Urgency,All Subscribers,82168,81598,25414,3814,246,12316.76,176
+EM-0237,2025-12-30 10:00,Newsletter,Plain/Descriptive,All Subscribers,82839,81171,30147,2622,43,1796.24,99
+EM-0238,2025-12-31 06:00,Promotional,Discount Offer,All Subscribers,83599,82843,25298,4162,315,10758.15,176
