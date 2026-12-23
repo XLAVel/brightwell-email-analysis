@@ -1,0 +1,445 @@
+table Campaigns
+	lineageTag: 6ab2f2fd-3009-5551-aee5-f9f11f193e1d
+
+	/// Number of campaigns after removing duplicates.
+	measure 'Campaigns Sent' = COUNTROWS ( Campaigns )
+		formatString: #,0
+		displayFolder: 1 Volume
+		lineageTag: 723fdc58-865a-5879-8041-a530ff4ddde1
+
+	/// Emails that reached an inbox.
+	measure 'Emails Delivered' = SUM ( Campaigns[Delivered] )
+		formatString: #,0
+		displayFolder: 1 Volume
+		lineageTag: f3131e49-6b85-5643-b6eb-0f7a1cb05a70
+
+	/// Average emails sent on campaigns to the full list.
+	measure 'List Size' = CALCULATE ( AVERAGE ( Campaigns[Sent] ), Campaigns[Audience] = "All Subscribers" )
+		formatString: #,0
+		displayFolder: 1 Volume
+		lineageTag: 247c7ab5-4219-5636-bf78-2e1313e9893d
+
+	/// Unique opens / delivered. Leaves out 6 campaigns with impossible open counts.
+	measure 'Open Rate' =
+			DIVIDE (
+			    SUM ( Campaigns[Opens] ),
+			    CALCULATE ( SUM ( Campaigns[Delivered] ), KEEPFILTERS ( NOT ISBLANK ( Campaigns[Opens] ) ) )
+			)
+		formatString: 0.0%
+		displayFolder: 2 Engagement
+		lineageTag: 59500efe-6fdd-531f-ab9f-f7a8f03fc9ca
+
+	/// Unique clicks / delivered.
+	measure 'Click-Through Rate' = DIVIDE ( SUM ( Campaigns[Clicks] ), [Emails Delivered] )
+		formatString: 0.00%
+		displayFolder: 2 Engagement
+		lineageTag: 3389375f-4ea1-56e7-9207-0d820350bc70
+
+	/// Unique clicks / unique opens.
+	measure 'Click-to-Open Rate' =
+			DIVIDE (
+			    CALCULATE ( SUM ( Campaigns[Clicks] ), KEEPFILTERS ( NOT ISBLANK ( Campaigns[Opens] ) ) ),
+			    SUM ( Campaigns[Opens] )
+			)
+		formatString: 0.0%
+		displayFolder: 2 Engagement
+		lineageTag: 57a7cfb7-a08e-5018-90d2-fcdc9f4c7830
+
+	/// Conversions / unique clicks.
+	measure 'Conversion Rate' = DIVIDE ( SUM ( Campaigns[Conversions] ), SUM ( Campaigns[Clicks] ) )
+		formatString: 0.00%
+		displayFolder: 2 Engagement
+		lineageTag: ec8ac3e2-4859-502b-8275-b063644702a0
+
+	/// Open rate, shown only where at least 3 campaigns back it up.
+	measure 'Open Rate (3+ sends)' = IF ( COUNT ( Campaigns[Opens] ) >= 3, [Open Rate] )
+		formatString: 0.0%
+		displayFolder: 2 Engagement
+		lineageTag: 3492e544-4b16-5dc9-b35e-2c5e579aa5e3
+
+	/// Recorded revenue. 3 campaigns have none recorded.
+	measure 'Total Revenue' = SUM ( Campaigns[Revenue] )
+		formatString: \$#,0
+		displayFolder: 3 Revenue
+		lineageTag: 937fec24-f63d-50d9-b503-bd6eecbc4e12
+
+	/// Revenue / delivered, for campaigns with recorded revenue.
+	measure 'Revenue per Email' =
+			DIVIDE (
+			    [Total Revenue],
+			    CALCULATE ( SUM ( Campaigns[Delivered] ), KEEPFILTERS ( NOT ISBLANK ( Campaigns[Revenue] ) ) )
+			)
+		formatString: \$0.000
+		displayFolder: 3 Revenue
+		lineageTag: 7b31fada-0b1b-5057-9eff-b7e3b4af85b8
+
+	/// Revenue / conversions, for campaigns with recorded revenue.
+	measure 'Average Order Value' =
+			DIVIDE (
+			    [Total Revenue],
+			    CALCULATE ( SUM ( Campaigns[Conversions] ), KEEPFILTERS ( NOT ISBLANK ( Campaigns[Revenue] ) ) )
+			)
+		formatString: \$0.00
+		displayFolder: 3 Revenue
+		lineageTag: 16a6e754-acb4-5919-8ebc-cbfb630bc5e9
+
+	/// People who unsubscribed.
+	measure 'Total Unsubscribes' = SUM ( Campaigns[Unsubscribes] )
+		formatString: #,0
+		displayFolder: 4 List health
+		lineageTag: d5245ed9-ceb3-5c6f-a209-800a3a3248ef
+
+	/// Unsubscribes / delivered.
+	measure 'Unsubscribe Rate' = DIVIDE ( [Total Unsubscribes], [Emails Delivered] )
+		formatString: 0.00%
+		displayFolder: 4 List health
+		lineageTag: 2993a29f-680e-5fb6-ae59-481fe5106921
+
+	/// Same email type, audience and weekday every week, so only weekly volume changes.
+	measure 'Newsletter Unsubscribe Rate' = CALCULATE ( [Unsubscribe Rate], KEEPFILTERS ( Campaigns[Campaign Type] = "Newsletter" ) )
+		formatString: 0.00%
+		displayFolder: 4 List health
+		lineageTag: 01e0706d-1aca-58df-801d-d049d8061ab2
+
+	/// Open rate of the Tuesday newsletter.
+	measure 'Newsletter Open Rate' = CALCULATE ( [Open Rate], KEEPFILTERS ( Campaigns[Campaign Type] = "Newsletter" ) )
+		formatString: 0.0%
+		displayFolder: 4 List health
+		lineageTag: bc090f6b-6d69-579f-b309-fecceaee23aa
+
+	/// The weekly cap chosen in the slicer. Defaults to 3.
+	measure 'Selected Cap' = SELECTEDVALUE ( 'Weekly Cap'[Cap], 3 )
+		formatString: 0
+		displayFolder: 5 Weekly cap
+		lineageTag: 618157ad-9d9a-51db-a645-5f492b337dbb
+
+	/// Weeks with more campaigns than the cap.
+	measure 'Weeks Over Cap' =
+			VAR Cap = [Selected Cap]
+			RETURN
+			    CALCULATE ( DISTINCTCOUNT ( Campaigns[Week Start] ), KEEPFILTERS ( Campaigns[Campaigns That Week] > Cap ) ) + 0
+		formatString: #,0
+		displayFolder: 5 Weekly cap
+		lineageTag: fe500dd5-0ff1-5e9f-a9da-ebb1e28427fe
+
+	/// Campaigns ranked below the cap within their week.
+	measure 'Sends Over Cap' =
+			VAR Cap = [Selected Cap]
+			RETURN
+			    CALCULATE ( COUNTROWS ( Campaigns ), KEEPFILTERS ( Campaigns[Keep Rank] > Cap ) ) + 0
+		formatString: #,0
+		displayFolder: 5 Weekly cap
+		lineageTag: dcd92912-2e50-5415-baf9-3230c6a64027
+
+	/// Campaigns that stay under the cap.
+	measure 'Sends Within Cap' = [Campaigns Sent] - [Sends Over Cap]
+		formatString: #,0
+		displayFolder: 5 Weekly cap
+		lineageTag: eb297a6a-0c90-5584-8d58-b0d42eda4bb6
+
+	/// Revenue earned by the campaigns over the cap.
+	measure 'Revenue Over Cap' =
+			VAR Cap = [Selected Cap]
+			RETURN
+			    CALCULATE ( SUM ( Campaigns[Revenue Estimated] ), KEEPFILTERS ( Campaigns[Keep Rank] > Cap ) ) + 0
+		formatString: \$#,0
+		displayFolder: 5 Weekly cap
+		lineageTag: 7f4419b6-695f-5cec-8a7b-9803695a194a
+
+	/// Share of all email revenue earned by campaigns over the cap.
+	measure 'Revenue Over Cap %' = DIVIDE ( [Revenue Over Cap], CALCULATE ( SUM ( Campaigns[Revenue Estimated] ), ALL ( Campaigns ) ) )
+		formatString: 0.0%
+		displayFolder: 5 Weekly cap
+		lineageTag: e6e592d3-e4b5-52cd-9622-a5127cfd02b9
+
+	/// Estimated unsubscribes avoided by moving campaigns over the cap to quiet weeks.
+	measure 'Unsubscribes Avoided' =
+			-- If the extra campaigns move to quiet weeks, every email in a crowded week
+			-- gets the lower unsubscribe rate newsletters show at that weekly volume.
+			VAR Cap = [Selected Cap]
+			VAR QuietRate =
+			    CALCULATE ( [Unsubscribe Rate], ALL ( Campaigns ), Campaigns[Campaign Type] = "Newsletter", Campaigns[Campaigns That Week] <= 2 )
+			VAR CapRate =
+			    IF (
+			        Cap <= 2,
+			        QuietRate,
+			        CALCULATE ( [Unsubscribe Rate], ALL ( Campaigns ), Campaigns[Campaign Type] = "Newsletter", Campaigns[Campaigns That Week] = Cap )
+			    )
+			RETURN
+			    SUMX (
+			        FILTER ( Campaigns, Campaigns[Campaigns That Week] > Cap ),
+			        Campaigns[Delivered]
+			            * ( Campaigns[Expected Unsubscribe Rate] - IF ( Campaigns[Keep Rank] > Cap, QuietRate, CapRate ) )
+			    ) + 0
+		formatString: #,0
+		displayFolder: 5 Weekly cap
+		lineageTag: b9be4dce-129b-5338-8032-85ba287299b8
+
+	/// Share of all unsubscribes avoided.
+	measure 'Unsubscribes Avoided %' = DIVIDE ( [Unsubscribes Avoided], CALCULATE ( [Total Unsubscribes], ALL ( Campaigns ) ) )
+		formatString: 0.0%
+		displayFolder: 5 Weekly cap
+		lineageTag: 08a5468a-2d12-568b-9084-b092fb49bf31
+
+	column 'Campaign ID'
+		dataType: string
+		lineageTag: 7efef998-7c1b-5d71-add4-6e9a97709c32
+		summarizeBy: none
+		sourceColumn: Campaign ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Sent At'
+		dataType: dateTime
+		formatString: yyyy-mm-dd hh:nn
+		lineageTag: 2684a9d2-6432-5e7d-9778-03a40c1ebb5b
+		summarizeBy: none
+		sourceColumn: Sent At
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Campaign Type'
+		dataType: string
+		lineageTag: 5f71314d-31d6-5c3e-b2db-6ba6649ee540
+		summarizeBy: none
+		sourceColumn: Campaign Type
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Subject Line'
+		dataType: string
+		lineageTag: 7cd817b4-95ab-5927-ab1d-1a00c85e11b8
+		summarizeBy: none
+		sourceColumn: Subject Line
+
+		annotation SummarizationSetBy = Automatic
+
+	column Audience
+		dataType: string
+		lineageTag: adb8f6b6-b83e-5587-957d-c3d3c7e189f1
+		summarizeBy: none
+		sourceColumn: Audience
+
+		annotation SummarizationSetBy = Automatic
+
+	column Sent
+		dataType: int64
+		formatString: #,0
+		lineageTag: 7b42de78-f264-57b2-83a6-29dbf78f6060
+		summarizeBy: sum
+		sourceColumn: Sent
+
+		annotation SummarizationSetBy = Automatic
+
+	column Delivered
+		dataType: int64
+		formatString: #,0
+		lineageTag: 2ac74ab9-0cd1-5559-baea-9667a9c14eda
+		summarizeBy: sum
+		sourceColumn: Delivered
+
+		annotation SummarizationSetBy = Automatic
+
+	column Opens
+		dataType: int64
+		formatString: #,0
+		lineageTag: 2c7b50a7-21b5-5f08-b6cb-8436d50df82d
+		summarizeBy: sum
+		sourceColumn: Opens
+
+		annotation SummarizationSetBy = Automatic
+
+	column Clicks
+		dataType: int64
+		formatString: #,0
+		lineageTag: 0e6c54ea-1714-53a7-96c3-f6b64a89b704
+		summarizeBy: sum
+		sourceColumn: Clicks
+
+		annotation SummarizationSetBy = Automatic
+
+	column Conversions
+		dataType: int64
+		formatString: #,0
+		lineageTag: 285f550b-4bb1-530c-a113-7b3b3b871c12
+		summarizeBy: sum
+		sourceColumn: Conversions
+
+		annotation SummarizationSetBy = Automatic
+
+	column Revenue
+		dataType: double
+		formatString: \$#,0.00
+		lineageTag: 70ddad03-56a9-50c5-9412-d5fd25d1502e
+		summarizeBy: sum
+		sourceColumn: Revenue
+
+		annotation SummarizationSetBy = Automatic
+
+	column Unsubscribes
+		dataType: int64
+		formatString: #,0
+		lineageTag: 56ec07c9-90b7-57ef-b68d-7947fcd6f672
+		summarizeBy: sum
+		sourceColumn: Unsubscribes
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Send Date'
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 54297cea-cb42-518d-b0c6-5e086815e885
+		summarizeBy: none
+		sourceColumn: Send Date
+
+		annotation SummarizationSetBy = Automatic
+
+	column Hour
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 75947e04-79fa-52b0-a104-84438c85c388
+		summarizeBy: none
+		sourceColumn: Hour
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Send Hour'
+		dataType: string
+		lineageTag: 4c1f20e0-3a51-53af-afad-dc980f9ee2e8
+		summarizeBy: none
+		sourceColumn: Send Hour
+		sortByColumn: Hour
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Weekday No'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 13f90bd6-9755-5896-95ef-72b8baf4e476
+		summarizeBy: none
+		sourceColumn: Weekday No
+
+		annotation SummarizationSetBy = Automatic
+
+	column Weekday
+		dataType: string
+		lineageTag: 920cafdf-5c2c-524e-afe1-05e7172ff1df
+		summarizeBy: none
+		sourceColumn: Weekday
+		sortByColumn: 'Weekday No'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Week Start'
+		dataType: dateTime
+		formatString: d mmm yyyy
+		lineageTag: 8484d773-1de8-5352-b452-23d63ee4afd9
+		summarizeBy: none
+		sourceColumn: Week Start
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Campaigns That Week'
+		dataType: int64
+		formatString: 0
+		lineageTag: 875862de-77d2-5aae-b5bc-ef78ceff5a4d
+		summarizeBy: none
+		sourceColumn: Campaigns That Week
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Weekly Volume'
+		dataType: string
+		lineageTag: 2d69a67f-ee35-5db3-ba81-c1b4e3ab5b9b
+		summarizeBy: none
+		sourceColumn: Weekly Volume
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Revenue Estimated' =
+			-- 3 campaigns have no recorded revenue: estimate it as conversions x the
+			-- average order value of that subject line style. Used only for the cap analysis.
+			VAR Style = Campaigns[Subject Line]
+			VAR Known = FILTER ( ALL ( Campaigns ), Campaigns[Subject Line] = Style && NOT ISBLANK ( Campaigns[Revenue] ) )
+			RETURN
+			    IF (
+			        ISBLANK ( Campaigns[Revenue] ),
+			        Campaigns[Conversions] * DIVIDE ( SUMX ( Known, Campaigns[Revenue] ), SUMX ( Known, Campaigns[Conversions] ) ),
+			        Campaigns[Revenue]
+			    )
+		dataType: double
+		formatString: \$#,0.00
+		lineageTag: be94b428-ccb6-58f1-89c0-0a0718dce0f0
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Keep Rank' =
+			-- Order in which campaigns would be kept within a week: newsletter first, then by revenue
+			VAR ThisWeek = Campaigns[Week Start]
+			VAR ThisScore = Campaigns[Revenue Estimated] + IF ( Campaigns[Campaign Type] = "Newsletter", 10000000, 0 )
+			RETURN
+			    COUNTROWS (
+			        FILTER (
+			            ALL ( Campaigns ),
+			            Campaigns[Week Start] = ThisWeek
+			                && Campaigns[Revenue Estimated] + IF ( Campaigns[Campaign Type] = "Newsletter", 10000000, 0 ) > ThisScore
+			        )
+			    ) + 1
+		dataType: int64
+		formatString: 0
+		lineageTag: eb7377ac-a49f-5746-bc6f-e7412d788ec2
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Expected Unsubscribe Rate' =
+			-- Newsletter unsubscribe rate at this week's volume (1-2 pooled, 5 or more pooled)
+			VAR Volume = MAX ( 2, MIN ( Campaigns[Campaigns That Week], 5 ) )
+			VAR Peers =
+			    FILTER (
+			        ALL ( Campaigns ),
+			        Campaigns[Campaign Type] = "Newsletter"
+			            && MAX ( 2, MIN ( Campaigns[Campaigns That Week], 5 ) ) = Volume
+			    )
+			RETURN
+			    DIVIDE ( SUMX ( Peers, Campaigns[Unsubscribes] ), SUMX ( Peers, Campaigns[Delivered] ) )
+		dataType: double
+		formatString: 0.00%
+		lineageTag: d043cd4b-f3ce-5921-9b1c-76cc99d12409
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Campaigns = m
+		mode: import
+		source =
+				let
+				    Source = #"Raw CSV",
+				    // 8 campaigns appear twice with identical values
+				    RemovedDuplicates = Table.Distinct(Source, {"campaign_id"}),
+				    // Labels differ only by case or stray spaces
+				    CleanAudience = Table.TransformColumns(RemovedDuplicates, {{"audience_segment", each let t = Text.Lower(Text.Trim(_)) in if t = "vip" then "VIP" else Text.Proper(t), type text}}),
+				    BlankToNull = Table.ReplaceValue(CleanAudience, "", null, Replacer.ReplaceValue, {"revenue"}),
+				    Typed = Table.TransformColumnTypes(BlankToNull, {{"send_datetime", type datetime}, {"emails_sent", Int64.Type}, {"emails_delivered", Int64.Type}, {"unique_opens", Int64.Type}, {"unique_clicks", Int64.Type}, {"conversions", Int64.Type}, {"revenue", type number}, {"unsubscribes", Int64.Type}}, "en-US"),
+				    Renamed = Table.RenameColumns(Typed, {{"campaign_id", "Campaign ID"}, {"send_datetime", "Sent At"}, {"campaign_type", "Campaign Type"}, {"subject_line_style", "Subject Line"}, {"audience_segment", "Audience"}, {"emails_sent", "Sent"}, {"emails_delivered", "Delivered"}, {"unique_opens", "Raw Opens"}, {"unique_clicks", "Clicks"}, {"conversions", "Conversions"}, {"revenue", "Revenue"}, {"unsubscribes", "Unsubscribes"}}),
+				    // 6 campaigns report more opens than emails delivered: blank those opens, keep the row
+				    ValidOpens = Table.AddColumn(Renamed, "Opens", each if [Raw Opens] <= [Delivered] then [Raw Opens] else null, Int64.Type),
+				    SendDate = Table.AddColumn(ValidOpens, "Send Date", each DateTime.Date([Sent At]), type date),
+				    Hour = Table.AddColumn(SendDate, "Hour", each Time.Hour(DateTime.Time([Sent At])), Int64.Type),
+				    HourLabel = Table.AddColumn(Hour, "Send Hour", each Text.From(if Number.Mod([Hour], 12) = 0 then 12 else Number.Mod([Hour], 12)) & (if [Hour] < 12 then " AM" else " PM"), type text),
+				    WeekdayNo = Table.AddColumn(HourLabel, "Weekday No", each Date.DayOfWeek([Send Date], Day.Monday) + 1, Int64.Type),
+				    Weekday = Table.AddColumn(WeekdayNo, "Weekday", each Text.Start(Date.DayOfWeekName([Send Date], "en-US"), 3), type text),
+				    WeekStart = Table.AddColumn(Weekday, "Week Start", each Date.StartOfWeek([Send Date], Day.Monday), type date),
+				    // How many campaigns went out that Monday-to-Sunday week, to any audience
+				    WeekCounts = Table.Group(WeekStart, {"Week Start"}, {{"Campaigns That Week", each Table.RowCount(_), Int64.Type}}),
+				    Joined = Table.NestedJoin(WeekStart, {"Week Start"}, WeekCounts, {"Week Start"}, "w", JoinKind.LeftOuter),
+				    Expanded = Table.ExpandTableColumn(Joined, "w", {"Campaigns That Week"}),
+				    Volume = Table.AddColumn(Expanded, "Weekly Volume", each if [Campaigns That Week] >= 5 then "5+" else Text.From([Campaigns That Week]), type text),
+				    Result = Table.RemoveColumns(Volume, {"Raw Opens"})
+				in
+				    Result
+
+	annotation PBI_ResultType = Table

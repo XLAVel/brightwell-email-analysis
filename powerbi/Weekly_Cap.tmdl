@@ -1,0 +1,21 @@
+table 'Weekly Cap'
+	lineageTag: f002e934-1af3-5b03-b4ab-44378d0fd0ac
+
+	column Cap
+		dataType: int64
+		formatString: 0
+		lineageTag: 950248c6-fd95-519c-8acb-282ce14dfbcc
+		summarizeBy: none
+		sourceColumn: Cap
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Weekly Cap' = m
+		mode: import
+		source =
+				let
+				    Source = #table(type table [Cap = Int64.Type], {{2}, {3}, {4}})
+				in
+				    Source
+
+	annotation PBI_ResultType = Table
